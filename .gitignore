@@ -1,0 +1,111 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# macOS resource forks (external drive)
+._*
+
+# Firebase CLI debug logs
+ui-debug.log
+database-debug.log
+pubsub-debug.log
+.runtimeconfig.json
+
+# ─── Secrets & credentials (never commit) ──────────────────────────────────
+# Environment files
+.env
+.env.*
+*.env
+!.env.example
+
+# Firebase / Google Cloud service-account keys (admin access to the project!)
+*service-account*.json
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+gcloud-credentials.json
+credentials.json
+secrets.json
+secrets/
+
+# Native Firebase config (if Android/iOS/macOS are added later)
+google-services.json
+GoogleService-Info.plist
+
+# Android signing
+key.properties
+*.jks
+*.keystore
+/android/local.properties
+
+# Apple signing / provisioning
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Private keys & certificates
+*.pem
+*.key
+*.crt
+
+# Firebase CI token, if you ever save one to a file
+.firebase-token
+
+# Local editor / AI-assistant settings
+.vscode/settings.json
+.claude/settings.local.json
+
+# NOTE: lib/firebase_options.dart is intentionally committed. A Firebase *web*
+# apiKey is a public client identifier (it ships inside main.dart.js on the
+# live site), not a secret; access is protected by firestore.rules. Uncomment
+# the line below only if you'd rather keep it out of the repo (you'd then need
+# to regenerate it with `flutterfire configure` after cloning).
+# lib/firebase_options.dart
